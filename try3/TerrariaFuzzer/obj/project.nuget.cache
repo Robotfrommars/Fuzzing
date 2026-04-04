@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "dgSpecHash": "SZmJWRXR702ViG2RoXDm8Y24LGUA2nR+EYTdC3fSS+TrePFOKLzP1YpeD7x8+Y8TBqY617G5nSSrg4Z6pbWPUQ==",
+  "success": true,
+  "projectFilePath": "/home/gunnar/CS6493/Project/Project_Files/try3/TerrariaFuzzer/TerrariaFuzzer.csproj",
+  "expectedPackageFiles": [
+    "/home/gunnar/.nuget/packages/dnlib/4.4.0/dnlib.4.4.0.nupkg.sha512",
+    "/home/gunnar/.nuget/packages/lib.harmony/2.3.3/lib.harmony.2.3.3.nupkg.sha512",
+    "/home/gunnar/.nuget/packages/sharpfuzz/2.2.0/sharpfuzz.2.2.0.nupkg.sha512",
+    "/home/gunnar/.nuget/packages/sharpfuzz.common/2.2.0/sharpfuzz.common.2.2.0.nupkg.sha512",
+    "/home/gunnar/.nuget/packages/system.memory/4.6.0/system.memory.4.6.0.nupkg.sha512",
+    "/home/gunnar/.nuget/packages/system.text.encodings.web/8.0.0/system.text.encodings.web.8.0.0.nupkg.sha512",
+    "/home/gunnar/.nuget/packages/system.text.json/8.0.1/system.text.json.8.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

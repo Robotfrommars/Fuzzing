@@ -1,0 +1,49 @@
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/Terraria_Fuzzer.exe
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/Terraria_Fuzzer.deps.json
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/Terraria_Fuzzer.runtimeconfig.json
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/Terraria_Fuzzer.dll
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/Terraria_Fuzzer.pdb
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.GeneratedMSBuildEditorConfig.editorconfig
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.AssemblyInfoInputs.cache
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.AssemblyInfo.cs
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.csproj.CoreCompileInputs.cache
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.dll
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/refint/Terraria_Fuzzer.dll
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.pdb
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.genruntimeconfig.cache
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/ref/Terraria_Fuzzer.dll
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/dnlib.dll
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/SharpFuzz.dll
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/SharpFuzz.Common.dll
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/ReLogic.dll
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/Terraria.exe
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/Microsoft.Xna.Framework.Content.Pipeline.dll
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/ReLogic.pdb
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/ReLogic.xml
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.csproj.AssemblyReference.cache
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria.4E8E21FC.Up2Date
+C:/Users/Owner/Desktop/Spring 2026/CS 6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/Corpus/t.plr
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/Corpus/t.plr
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/Terraria_Fuzzer
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/Terraria_Fuzzer.deps.json
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/Terraria_Fuzzer.runtimeconfig.json
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/Terraria_Fuzzer.dll
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/Terraria_Fuzzer.pdb
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/dnlib.dll
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/0Harmony.dll
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/SharpFuzz.dll
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/SharpFuzz.Common.dll
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/FNA.dll
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/ReLogic.dll
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net10.0/tModLoader.dll
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.csproj.AssemblyReference.cache
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.GeneratedMSBuildEditorConfig.editorconfig
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.AssemblyInfoInputs.cache
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.AssemblyInfo.cs
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.csproj.CoreCompileInputs.cache
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria.4E8E21FC.Up2Date
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.dll
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/refint/Terraria_Fuzzer.dll
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.pdb
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/Terraria_Fuzzer.genruntimeconfig.cache
+/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/obj/Debug/net10.0/ref/Terraria_Fuzzer.dll

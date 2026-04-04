@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.4.11626.88 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "FuzzTarget", "FuzzTarget.csproj", "{D0AD9628-651D-5EFE-7288-8787DE03BDCD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D0AD9628-651D-5EFE-7288-8787DE03BDCD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D0AD9628-651D-5EFE-7288-8787DE03BDCD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D0AD9628-651D-5EFE-7288-8787DE03BDCD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D0AD9628-651D-5EFE-7288-8787DE03BDCD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8DBB8165-E88A-4A10-A0F4-C11E46C33041}
+	EndGlobalSection
+EndGlobal

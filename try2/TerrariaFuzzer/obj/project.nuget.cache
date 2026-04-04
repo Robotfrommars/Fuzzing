@@ -1,0 +1,17 @@
+{
+  "version": 2,
+  "dgSpecHash": "33IicCKut+xBEG8sHJFBIwx4+AuUkEREpDyMxoYvJZ1R/exkKBGAKEL7b8GoqkRccG8n4rGUSKxp22MLGAKC/Q==",
+  "success": true,
+  "projectFilePath": "/home/gunnar/CS6493/Project/Project_Files/try2/TerrariaFuzzer/TerrariaFuzzer.csproj",
+  "expectedPackageFiles": [
+    "/home/gunnar/.nuget/packages/dnlib/4.4.0/dnlib.4.4.0.nupkg.sha512",
+    "/home/gunnar/.nuget/packages/microsoft.net.illink.tasks/8.0.25/microsoft.net.illink.tasks.8.0.25.nupkg.sha512",
+    "/home/gunnar/.nuget/packages/sharpfuzz/2.2.0/sharpfuzz.2.2.0.nupkg.sha512",
+    "/home/gunnar/.nuget/packages/sharpfuzz.common/2.2.0/sharpfuzz.common.2.2.0.nupkg.sha512",
+    "/home/gunnar/.nuget/packages/system.memory/4.6.0/system.memory.4.6.0.nupkg.sha512",
+    "/home/gunnar/.nuget/packages/microsoft.netcore.app.runtime.linux-x64/8.0.25/microsoft.netcore.app.runtime.linux-x64.8.0.25.nupkg.sha512",
+    "/home/gunnar/.nuget/packages/microsoft.aspnetcore.app.runtime.linux-x64/8.0.25/microsoft.aspnetcore.app.runtime.linux-x64.8.0.25.nupkg.sha512",
+    "/home/gunnar/.nuget/packages/microsoft.netcore.app.host.linux-x64/8.0.25/microsoft.netcore.app.host.linux-x64.8.0.25.nupkg.sha512"
+  ],
+  "logs": []
+}

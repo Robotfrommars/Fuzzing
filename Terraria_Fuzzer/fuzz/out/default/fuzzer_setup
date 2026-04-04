@@ -1,0 +1,8 @@
+# environment variables:
+AFL_CUSTOM_INFO_PROGRAM=dotnet
+AFL_CUSTOM_INFO_PROGRAM_ARGV=/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net8.0/Terraria_Fuzzer.dll
+AFL_CUSTOM_INFO_OUT=./fuzz/out/default
+AFL_SKIP_BIN_CHECK=1
+AFL_SKIP_CPUFREQ=1
+# command line:
+'afl-fuzz' '-i' './fuzz/in' '-o' './fuzz/out' '-t' '10000' '--' 'dotnet' '/home/gunnar/CS6493/Project/Project_Files/Terraria_Fuzzer/bin/Debug/net8.0/Terraria_Fuzzer.dll'

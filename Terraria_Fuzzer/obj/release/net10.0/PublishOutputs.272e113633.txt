@@ -1,0 +1,13 @@
+/home/gunnar/CS6493/Project/bin/Terraria_Fuzzer
+/home/gunnar/CS6493/Project/bin/Corpus/t.plr
+/home/gunnar/CS6493/Project/bin/Terraria_Fuzzer.dll
+/home/gunnar/CS6493/Project/bin/Terraria_Fuzzer.deps.json
+/home/gunnar/CS6493/Project/bin/Terraria_Fuzzer.runtimeconfig.json
+/home/gunnar/CS6493/Project/bin/Terraria_Fuzzer.pdb
+/home/gunnar/CS6493/Project/bin/dnlib.dll
+/home/gunnar/CS6493/Project/bin/0Harmony.dll
+/home/gunnar/CS6493/Project/bin/SharpFuzz.dll
+/home/gunnar/CS6493/Project/bin/SharpFuzz.Common.dll
+/home/gunnar/CS6493/Project/bin/FNA.dll
+/home/gunnar/CS6493/Project/bin/ReLogic.dll
+/home/gunnar/CS6493/Project/bin/tModLoader.dll

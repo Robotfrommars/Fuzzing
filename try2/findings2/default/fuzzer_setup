@@ -1,0 +1,8 @@
+# environment variables:
+AFL_CUSTOM_INFO_PROGRAM=publish3/TerrariaFuzzer
+AFL_CUSTOM_INFO_PROGRAM_ARGV=
+AFL_CUSTOM_INFO_OUT=../findings2/default
+AFL_MAP_SIZE=65536
+AFL_SKIP_BIN_CHECK=1
+# command line:
+'afl-fuzz' '-i' 'Corpus' '-o' '../findings2' '--' 'publish3/TerrariaFuzzer'

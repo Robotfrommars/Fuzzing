@@ -1,0 +1,8 @@
+# environment variables:
+AFL_CUSTOM_INFO_PROGRAM=dotnet
+AFL_CUSTOM_INFO_PROGRAM_ARGV=bin/Debug/net8.0/linux-x64/TerrariaFuzzer.dll
+AFL_CUSTOM_INFO_OUT=../finding4/default
+AFL_MAP_SIZE=65536
+AFL_SKIP_BIN_CHECK=1
+# command line:
+'afl-fuzz' '-i' 'Corpus' '-o' '../finding4' '--' 'dotnet' 'bin/Debug/net8.0/linux-x64/TerrariaFuzzer.dll'

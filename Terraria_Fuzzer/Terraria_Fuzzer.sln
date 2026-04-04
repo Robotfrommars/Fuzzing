@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Terraria_Fuzzer", "Terraria_Fuzzer.csproj", "{C843E695-D682-12EF-96B9-11D8BBF6A10E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C843E695-D682-12EF-96B9-11D8BBF6A10E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C843E695-D682-12EF-96B9-11D8BBF6A10E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C843E695-D682-12EF-96B9-11D8BBF6A10E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C843E695-D682-12EF-96B9-11D8BBF6A10E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A8DCD515-F773-407D-8562-07B622CB43CA}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,11 @@
+/home/gunnar/CS6493/Project/Project_Files/try2/FuzzTarget/bin/Debug/net8.0/FuzzTarget.deps.json
+/home/gunnar/CS6493/Project/Project_Files/try2/FuzzTarget/bin/Debug/net8.0/FuzzTarget.dll
+/home/gunnar/CS6493/Project/Project_Files/try2/FuzzTarget/bin/Debug/net8.0/FuzzTarget.pdb
+/home/gunnar/CS6493/Project/Project_Files/try2/FuzzTarget/obj/Debug/net8.0/FuzzTarget.GeneratedMSBuildEditorConfig.editorconfig
+/home/gunnar/CS6493/Project/Project_Files/try2/FuzzTarget/obj/Debug/net8.0/FuzzTarget.AssemblyInfoInputs.cache
+/home/gunnar/CS6493/Project/Project_Files/try2/FuzzTarget/obj/Debug/net8.0/FuzzTarget.AssemblyInfo.cs
+/home/gunnar/CS6493/Project/Project_Files/try2/FuzzTarget/obj/Debug/net8.0/FuzzTarget.csproj.CoreCompileInputs.cache
+/home/gunnar/CS6493/Project/Project_Files/try2/FuzzTarget/obj/Debug/net8.0/FuzzTarget.dll
+/home/gunnar/CS6493/Project/Project_Files/try2/FuzzTarget/obj/Debug/net8.0/refint/FuzzTarget.dll
+/home/gunnar/CS6493/Project/Project_Files/try2/FuzzTarget/obj/Debug/net8.0/FuzzTarget.pdb
+/home/gunnar/CS6493/Project/Project_Files/try2/FuzzTarget/obj/Debug/net8.0/ref/FuzzTarget.dll

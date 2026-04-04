@@ -1,0 +1,4 @@
+/home/gunnar/CS6493/Project/Project_Files/try2/TerrariaFuzzer/publish/TerrariaFuzzer.pdb
+/home/gunnar/CS6493/Project/Project_Files/try2/TerrariaFuzzer/publish/Corpus/t.plr
+/home/gunnar/CS6493/Project/Project_Files/try2/TerrariaFuzzer/publish/FuzzTarget.pdb
+/home/gunnar/CS6493/Project/Project_Files/try2/TerrariaFuzzer/publish/TerrariaFuzzer

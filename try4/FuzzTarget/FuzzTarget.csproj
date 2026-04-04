@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Library</OutputType>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Optimize>false</Optimize>
+    <DebugType>portable</DebugType>
+  </PropertyGroup>
+  <!-- NO Terraria, HarmonyLib, FNA, or ReLogic references.
+       FuzzTarget.dll must have zero static initializers from game code.
+       It only uses System.Reflection and System.IO from BCL. -->
+</Project>

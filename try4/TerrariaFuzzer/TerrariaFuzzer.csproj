@@ -1,0 +1,40 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>disable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Optimize>false</Optimize>
+    <DebugType>portable</DebugType>
+    <ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>None</ResolveAssemblyWarnOrErrorOnTargetArchitectureMismatch>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="SharpFuzz"    Version="2.2.0" />
+    <PackageReference Include="Lib.Harmony"  Version="2.3.3" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- FuzzTarget.dll — gets instrumented, contains only FuzzTarget.Run() -->
+    <ProjectReference Include="..\FuzzTarget\FuzzTarget.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Terraria game dlls — needed by Initializer.cs -->
+    <Reference Include="FNA">
+      <HintPath>lib\FNA.dll</HintPath>
+    </Reference>
+    <Reference Include="ReLogic">
+      <HintPath>lib\ReLogic.dll</HintPath>
+    </Reference>
+    <Reference Include="Terraria">
+      <HintPath>lib\tModLoader.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Update="Corpus\t.plr">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,6 @@
+# environment variables:
+AFL_CUSTOM_INFO_PROGRAM=dotnet
+AFL_CUSTOM_INFO_PROGRAM_ARGV=bin/Debug/net8.0/Terraria_Fuzzer.dll
+AFL_CUSTOM_INFO_OUT=findings
+# command line:
+'afl-fuzz' '-n' '-i' 'Corpus' '-o' 'findings' '--' 'dotnet' 'bin/Debug/net8.0/Terraria_Fuzzer.dll'

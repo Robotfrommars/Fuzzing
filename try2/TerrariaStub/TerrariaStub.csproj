@@ -1,0 +1,10 @@
+<!-- TerrariaStub/TerrariaStub.csproj -->
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Library</OutputType>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <Optimize>false</Optimize>
+  </PropertyGroup>
+  <!-- NO FNA, NO ReLogic, NO XNA — stub them out -->
+</Project>
