@@ -7,7 +7,7 @@ using Terraria;
 using Terraria.ModLoader;
 using Terraria.IO;
 using Terraria.WorldBuilding;
-
+//This is a mod that will connect to a server that afl++ runs if it works
 namespace FuzzerTest1
 {
     public class FuzzSystem : ModSystem
