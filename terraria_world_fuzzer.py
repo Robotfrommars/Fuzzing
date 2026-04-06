@@ -15,9 +15,7 @@ from pathlib import Path
 from typing import Optional
 
 
-# ---------------------------------------------------------------------------
-# .wld format constants (verified against Terraria 1.4 source / community docs)
-# ---------------------------------------------------------------------------
+#Brutal honesty, this was a test that works somewhat well albeit slow.
 
 WLD_MAGIC = b"relogic"
 
