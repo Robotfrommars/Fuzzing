@@ -1,0 +1,31 @@
+# WAV
+magic_riff="RIFF"
+magic_wave="WAVE"
+chunk_fmt="fmt "
+chunk_data="data"
+chunk_LIST="LIST"
+chunk_bext="bext"
+
+# AIFF  
+magic_form="FORM"
+magic_aiff="AIFF"
+chunk_comm="COMM"
+chunk_ssnd="SSND"
+
+# FLAC
+magic_flac="fLaC"
+
+# OGG
+magic_ogg="OggS"
+
+# MP3 sync
+mp3_sync="\xff\xfb"
+mp3_sync2="\xff\xf3"
+
+# ID3
+id3_header="ID3"
+
+# Interesting integer values for chunk sizes
+size_zero="\x00\x00\x00\x00"
+size_max="\xff\xff\xff\xff"
+size_neg="\x80\x00\x00\x00"
